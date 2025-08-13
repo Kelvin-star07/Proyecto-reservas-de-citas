@@ -41,7 +41,7 @@ namespace Capa_Negocio_Reservass
 
             if (reservaCitaModel == null)
             {
-                LogicaLogger.Error($"Fallo al enviar correo a {correo} la reserva no llego a registrarse");
+                LogicaLogger.getInstancia().Error($"Fallo al enviar correo a {correo} la reserva no llego a registrarse");
                 throw new Exception("La reserva aun no se registrado");
             }
 
@@ -93,7 +93,7 @@ namespace Capa_Negocio_Reservass
 
                 var mensaje = new MailMessage(_smtp.SenderEmail, correo, asunto, cuerpo);
 
-                LogicaLogger.Info($"Correo enviado sastifactoriamente a '{correo}' despues de reservar su cita");
+                LogicaLogger.getInstancia().Info($"Correo enviado sastifactoriamente a '{correo}' despues de reservar su cita");
                 await cliente.SendMailAsync(mensaje);
             }
         }

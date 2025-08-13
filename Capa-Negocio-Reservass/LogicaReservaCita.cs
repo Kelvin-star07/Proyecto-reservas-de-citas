@@ -50,7 +50,7 @@ namespace Capa_Negocio_Reservass
 
                 if (reserva.CitaActiva(idUsuario, reservaModel.Fecha))
                 {
-                    LogicaLogger.Warning($"Usuario {nombre} intento reservar una cita {reservaModel.Fecha} con una cita activa");
+                    LogicaLogger.getInstancia().Warning($"Usuario {nombre} intento reservar una cita {reservaModel.Fecha} con una cita activa");
                     throw new ArgumentException("Ya tiene una reserva activa");
 
                 };
@@ -85,7 +85,7 @@ namespace Capa_Negocio_Reservass
                 var reservasSlot = reserva.contarReservasPorSlot(reservaModel.Fecha, horaInicioSlot, reservaModel.Turno);
                 if (reservasSlot >= config.CantidadEstaciones)
                 {
-                    LogicaLogger.Warning($"Usuario {nombre} intento reservar un cupo con hario lleno {DateTime.Now}");
+                    LogicaLogger.getInstancia().Warning($"Usuario {nombre} intento reservar un cupo con hario lleno {DateTime.Now}");
                     throw new ArgumentException("No hay cupos para ese horario");
                 };
 
@@ -110,13 +110,13 @@ namespace Capa_Negocio_Reservass
                 reserva.ReservarCita(nuevaReserva);
 
                 await envioGmail.EnviarGmail(nombre, correo, reservaModel);
-                LogicaLogger.Info($"Usuario {nombre} reservo una cita para {nuevaReserva.Fecha} (turno:{nuevaReserva.Turno})");
+                LogicaLogger.getInstancia().Info($"Usuario {nombre} reservo una cita para {nuevaReserva.Fecha} (turno:{nuevaReserva.Turno})");
                 return "Reserva registrada correctamente";
             }
             catch (Exception ex)
             {
 
-                LogicaLogger.Error($"Hubo un error al registrar una reserva por {nombre} para {reservaModel.Fecha} ");
+                LogicaLogger.getInstancia().Error($"Hubo un error al registrar una reserva por {nombre} para {reservaModel.Fecha} ");
                 return "Hubo un error al registrar la reserva: " + ex.Message;
             }
         }
@@ -145,11 +145,11 @@ namespace Capa_Negocio_Reservass
 
                 if (cita == null)
                 {
-                    LogicaLogger.Error($"Fallo al consultar reserva por usuario {nombre} no tenia cita");
+                    LogicaLogger.getInstancia().Error($"Fallo al consultar reserva por usuario {nombre} no tenia cita");
                     throw new ArgumentException("No tiene cita reservada");
                 }
 
-                LogicaLogger.Info($"El usuario {nombre} consulto su cita en fecha: {DateTime.Now}");
+                LogicaLogger.getInstancia().Info($"El usuario {nombre} consulto su cita en fecha: {DateTime.Now}");
                 return cita;
             }
             catch (Exception ex)

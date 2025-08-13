@@ -34,7 +34,7 @@ namespace Capa_Negocio_Reservass
             {
                 if (estacion == null)
                 {
-                    LogicaLogger.Error($"Fallo al agregar nueva estacion por admin:{admin} no indico el nombre de la estacion");
+                    LogicaLogger.getInstancia().Error($"Fallo al agregar nueva estacion por admin:{admin} no indico el nombre de la estacion");
                     throw new ArgumentNullException("No se indico una estacion para agregar");
 
                 }
@@ -48,7 +48,7 @@ namespace Capa_Negocio_Reservass
 
                 };
 
-                LogicaLogger.Info($"Se agrego una nueva estacion por el admin:{admin}, llamada {nuevaEstacion}");
+                LogicaLogger.getInstancia().Info($"Se agrego una nueva estacion por el admin:{admin}, llamada {nuevaEstacion}");
                 return _estacion.agregarEstacion(nuevaEstacion);
             }
             catch (Exception ex) 
@@ -69,18 +69,18 @@ namespace Capa_Negocio_Reservass
             {
                 if (estacion == null)
                 {
-                    LogicaLogger.Error($"Error al modificar estacion el admin:{admin} no indico cual estacion modificar");
+                    LogicaLogger.getInstancia().Error($"Error al modificar estacion el admin:{admin} no indico cual estacion modificar");
                     throw new ArgumentNullException("No se indico una estacion para modificar");
                 }
 
                 if (estacion.Id < 0)
                 {
-                    LogicaLogger.Error($"Error al modificar estacion por el admin:{admin} no se encontro la estacion a modificar");
+                    LogicaLogger.getInstancia().Error($"Error al modificar estacion por el admin:{admin} no se encontro la estacion a modificar");
                     throw new ArgumentException("El id debe ser positivo");
                 }
 
 
-                LogicaLogger.Modificacion($"Estacion modificada exitosamente por admin:{admin}");
+                LogicaLogger.getInstancia().Modificacion($"Estacion modificada exitosamente por admin:{admin}");
                 return _estacion.ModificarEstacion(estacion);
             }
             catch (Exception ex) 
@@ -104,13 +104,13 @@ namespace Capa_Negocio_Reservass
                 if (estaciones == null)
                 {
 
-                    LogicaLogger.Error($"Fallo al consultar las estaciones el admin:{admin} no encontro estaciones registrada");
+                    LogicaLogger.getInstancia().Error($"Fallo al consultar las estaciones el admin:{admin} no encontro estaciones registrada");
                     throw new Exception("No hay estaciones para registrar");
 
                 }
 
 
-                LogicaLogger.Info($"El admin '{admin}' consulto sastifactoriamente la estaciones existente");
+                LogicaLogger.getInstancia().Info($"El admin '{admin}' consulto sastifactoriamente la estaciones existente");
                 return estaciones;
             }
             catch (Exception ex) 

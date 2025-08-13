@@ -24,14 +24,14 @@ namespace Capa_Negocio_Reservass
 
                 if(contenido == null)
                 {
-                    LogicaLogger.Error($"Fallo al intentar leer el log de actividades  por el admin:{admin} en fecha:{DateTime.Now}");
+                    LogicaLogger.getInstancia().Error($"Fallo al intentar leer el log de actividades  por el admin:{admin} en fecha:{DateTime.Now}");
                     throw new Exception("Hubo un error al intentar leer el log");
 
 
                 }
 
 
-                LogicaLogger.Info($"El admin '{admin}' consulto el log a las {TimeOnly.FromDateTime(DateTime.Now)} el dia {DateOnly.FromDateTime(DateTime.Today)}" );
+                LogicaLogger.getInstancia().Info($"El admin '{admin}' consulto el log a las {TimeOnly.FromDateTime(DateTime.Now)} el dia {DateOnly.FromDateTime(DateTime.Today)}" );
                 return contenido;
 
             }catch (Exception ex) 

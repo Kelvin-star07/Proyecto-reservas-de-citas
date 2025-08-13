@@ -56,26 +56,26 @@ namespace Capa_Negocio_Reservass
 
                 if (string.IsNullOrEmpty(usuario.Correo) || !usuario.Correo.Contains("@"))
                 {
-                    LogicaLogger.Error($"Fallo al intentar registrase {usuario.Nombre} no ingreso bien el correo");
+                    LogicaLogger.getInstancia().Error($"Fallo al intentar registrase {usuario.Nombre} no ingreso bien el correo");
                     throw new Exception("El campo correo es obligatorio y debe tener formato valido");
                 }
 
 
                 if (registroUsuario.BuscarUsuario(usuario.Id))
                 {
-                    LogicaLogger.Error($"Error al registrase usuario {usuario.Nombre} ya tenia una cuenta");
+                    LogicaLogger.getInstancia().Error($"Error al registrase usuario {usuario.Nombre} ya tenia una cuenta");
                     throw new Exception("No se pudo registrar el usuario porque ya existe");
                 }
 
-                LogicaLogger.Info($"El usuario {usuario.Nombre} se registro correctamente fecha:{DateTime.Now}");
+                LogicaLogger.getInstancia().Info($"El usuario {usuario.Nombre} se registro correctamente fecha:{DateTime.Now}");
                 return registroUsuario.RegistroUsuario(usuario);
 
             }
             catch (Exception ex)
             {
 
-                Console.WriteLine("Hubo un error al registrarse el usuario " + ex.Message);
-                return null;
+                throw new Exception("Hubo un error al registrarse el usuario " + ex.Message);
+               
 
 
             }
@@ -93,20 +93,20 @@ namespace Capa_Negocio_Reservass
 
                 if (usuario == null)
                 {
-                    LogicaLogger.Error($"Fallo al intentar registrase usuario {nombre} ingreso mal sus credenciales");
+                    LogicaLogger.getInstancia().Error($"Fallo al intentar registrase usuario {nombre} ingreso mal sus credenciales");
                     throw new Exception("Usuario o contraseña incorrecta");
                 }
 
           
                 if(usuario.Rol && !usuario.Rol)
                 {
-                    LogicaLogger.Warning("Intento fallido de autenticacion por usuario no registrado");
+                    LogicaLogger.getInstancia().Warning("Intento fallido de autenticacion por usuario no registrado");
                     throw new Exception("Error al autenticarte el usuario no es registrado");    
                 }
 
 
 
-               LogicaLogger.Info($"El usuario {nombre} se autentico correctamente a las {TimeOnly.FromDateTime(DateTime.Now)} el dia {DateOnly.FromDateTime(DateTime.Today)}");
+               LogicaLogger.getInstancia().Info($"El usuario {nombre} se autentico correctamente a las {TimeOnly.FromDateTime(DateTime.Now)} el dia {DateOnly.FromDateTime(DateTime.Today)}");
                return usuario;
 
             }

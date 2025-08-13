@@ -15,53 +15,87 @@ namespace Capa_Negocio_Reservass
                                                 "capa-presentacion-Reservas\\LoggTXT.txt";
         private readonly static object _lockControl = new object();
 
+        private static LogicaLogger? Instacia = null;
 
 
-        public static void Error(string mensaje) 
+        private LogicaLogger() { }
+
+
+        public static LogicaLogger getInstancia()
         {
 
-            EscribirLogg("Error",mensaje);
-        
+            if (Instacia == null)
+            {
+
+                lock (_lockControl)
+                {
+
+                    if (Instacia == null)
+                    {
+
+                        Instacia  = new LogicaLogger();
+
+                         
+
+
+                    }
+
+                }
+
+            }
+
+            return Instacia;
         }
 
 
 
-        public static void Info(string mensaje) 
+
+        public  void Error(string mensaje)
         {
 
-            EscribirLogg("Info",mensaje);
-        
+            EscribirLogg("Error", mensaje);
+
         }
 
 
 
-        public static void Modificacion(string mensaje)
+        public void Info(string mensaje)
         {
 
-            EscribirLogg("Modificacion",mensaje);
-        
+            EscribirLogg("Info", mensaje);
+
         }
 
 
-        public static void Warning(string mensaje) 
+
+        public  void Modificacion(string mensaje)
         {
-            EscribirLogg("Warning",mensaje);
-        
+
+            EscribirLogg("Modificacion", mensaje);
+
         }
-       
 
 
-        private static void  EscribirLogg(string tipo,string mensaje) 
+        public  void Warning(string mensaje)
+        {
+            EscribirLogg("Warning", mensaje);
+
+        }
+
+
+
+        private  void EscribirLogg(string tipo, string mensaje)
         {
 
-            lock (_lockControl) {
+            lock (_lockControl)
+            {
 
                 string date = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
 
                 string actividad = $"{date} ---> {tipo}:{mensaje}";
-                File.AppendAllText(ruta,actividad+Environment.NewLine);
+                File.AppendAllText(ruta, actividad + Environment.NewLine);
             }
-       
+
         }
 
     }
