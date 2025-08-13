@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("capa-presentacion-Reservas")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e057619c1911e317ffe0b9ead62c5907ac3d34d8")]
 [assembly: System.Reflection.AssemblyProductAttribute("capa-presentacion-Reservas")]
 [assembly: System.Reflection.AssemblyTitleAttribute("capa-presentacion-Reservas")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,272 @@
+[
+  {
+    "ContainingType": "capa_presentacion_Reservas.Controllers.ConfiguracionReservaController",
+    "Method": "CrearConfiguracion",
+    "RelativePath": "api/ConfiguracionReserva/Crear-configuracion",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "capa_presentacion_Reservas.DTOS.ConfiguracionReservaDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "capa_presentacion_Reservas.Controllers.ConfiguracionReservaController",
+    "Method": "ModificarConfiguracion",
+    "RelativePath": "api/ConfiguracionReserva/Modificar-configuracion",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dTO",
+        "Type": "capa_presentacion_Reservas.DTOS.ConfiguracionReservaDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "capa_presentacion_Reservas.Controllers.ConfiguracionReservaController",
+    "Method": "GetConfiguracion",
+    "RelativePath": "api/ConfiguracionReserva/Obtener-configuracion",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "fecha",
+        "Type": "System.DateOnly",
+        "IsRequired": false
+      },
+      {
+        "Name": "turno",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "capa_presentacion_Reservas.DTOS.ConfiguracionReservaDTO",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "capa_presentacion_Reservas.Controllers.EstacionController",
+    "Method": "AgregarEstacion",
+    "RelativePath": "api/Estacion/Agregar-Estacion",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "estacion",
+        "Type": "capa_presentacion_Reservas.DTOS.EstacionDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "capa_presentacion_Reservas.Controllers.EstacionController",
+    "Method": "ModificarEstacion",
+    "RelativePath": "api/Estacion/Modificar-estacion",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "estacion",
+        "Type": "capa_presentacion_Reservas.DTOS.EstacionDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "capa_presentacion_Reservas.Controllers.EstacionController",
+    "Method": "obtenerEstaciones",
+    "RelativePath": "api/Estacion/Obtener-estaciones",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Capa_Datos_Reservas.Estacione, Capa-Datos-Reservas, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "capa_presentacion_Reservas.Controllers.GeneracionSlotController",
+    "Method": "ObtenerSlots",
+    "RelativePath": "api/GeneracionSlot/obtener-slots",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "fecha",
+        "Type": "System.DateOnly",
+        "IsRequired": false
+      },
+      {
+        "Name": "turno",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "capa_presentacion_Reservas.Controllers.RegistroUsuarioController",
+    "Method": "LoginUsuario",
+    "RelativePath": "api/RegistroUsuario/Login-usuario",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nombre",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "contrase\u00F1a",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "capa_presentacion_Reservas.Controllers.RegistroUsuarioController",
+    "Method": "RegistroUsuario",
+    "RelativePath": "api/RegistroUsuario/Registro-usuario",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "usuario",
+        "Type": "capa_presentacion_Reservas.DTOS.RegistroUsuarioDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "capa_presentacion_Reservas.Controllers.ReservaCitaController",
+    "Method": "ReservarCita",
+    "RelativePath": "api/ReservaCita/Registra-Reserva",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dTO",
+        "Type": "capa_presentacion_Reservas.DTOS.ReservaCitaDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "capa_presentacion_Reservas.Controllers.ReservaCitaController",
+    "Method": "GetReservaCita",
+    "RelativePath": "api/ReservaCita/Ver-mi-Reserva",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Capa_Datos_Reservas.ReservaCita",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "capa_presentacion_Reservas.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[capa_presentacion_Reservas.WeatherForecast, capa-presentacion-Reservas, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

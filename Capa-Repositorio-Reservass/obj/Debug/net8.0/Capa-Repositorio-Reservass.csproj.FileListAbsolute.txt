@@ -1,0 +1,16 @@
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Repositorio-Reservass\bin\Debug\net8.0\Capa-Repositorio-Reservass.deps.json
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Repositorio-Reservass\bin\Debug\net8.0\Capa-Repositorio-Reservass.dll
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Repositorio-Reservass\bin\Debug\net8.0\Capa-Repositorio-Reservass.pdb
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Repositorio-Reservass\bin\Debug\net8.0\Capa-Datos-Reservas.dll
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Repositorio-Reservass\bin\Debug\net8.0\Capa-Datos-Reservas.pdb
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Repositorio-Reservass\obj\Debug\net8.0\Capa-Repositorio-Reservass.csproj.AssemblyReference.cache
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Repositorio-Reservass\obj\Debug\net8.0\Capa-Repositorio-Reservass.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Repositorio-Reservass\obj\Debug\net8.0\Capa-Repositorio-Reservass.AssemblyInfoInputs.cache
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Repositorio-Reservass\obj\Debug\net8.0\Capa-Repositorio-Reservass.AssemblyInfo.cs
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Repositorio-Reservass\obj\Debug\net8.0\Capa-Repositorio-Reservass.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Repositorio-Reservass\obj\Debug\net8.0\Capa-Repositorio-Reservass.sourcelink.json
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Repositorio-Reservass\obj\Debug\net8.0\Capa-Rep.65D4C368.Up2Date
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Repositorio-Reservass\obj\Debug\net8.0\Capa-Repositorio-Reservass.dll
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Repositorio-Reservass\obj\Debug\net8.0\refint\Capa-Repositorio-Reservass.dll
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Repositorio-Reservass\obj\Debug\net8.0\Capa-Repositorio-Reservass.pdb
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Repositorio-Reservass\obj\Debug\net8.0\ref\Capa-Repositorio-Reservass.dll

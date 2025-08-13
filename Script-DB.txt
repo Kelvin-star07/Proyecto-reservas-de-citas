@@ -21,6 +21,9 @@ Año int not null,
 Rol bit not null
 )
 
+--restrinccion para que no haiga un usuario repetido
+alter table RegistroUsuario
+add constraint idx_noRepetirRegistro unique(Nombre,Apellido,Cedula,Correo,Contraseña,Sexo)
 
 -----------------------------------------------------------------------------------------------------
 
@@ -35,7 +38,9 @@ DuracionCitas int not null,
 CantidadEstaciones int not null
 )
 
-
+--no haiga dos configuración con la misma fecha y turno
+alter table ConfiguracionReserva
+add constraint UQ_FechaTurno  unique(Fecha, Turno);
 ----------------------------------------------------------
 create table Estaciones(
 Id int not null primary key identity,
@@ -57,6 +62,16 @@ Turno varchar(30) not null
 )
 
 
+--evita que un usuario tenga dos reservas el mismo día.
+alter table ReservaCitas
+add constraint UQ_Usuario_Fecha unique (IdUsuario, Fecha);
+
+--Evitar reservar la misma estacion y mismo slot
+alter table ReservaCitas
+add constraint idx_noRepetirEstacion UNIQUE (IdEstacion, Fecha, Hora)
+
+
+
 
 --------------------------------------------------------------
 create table Logs(
@@ -67,4 +82,6 @@ Hora time not null,
 Accion varchar(max)
 )
  
+
+
 ------------------------------------------------------------------

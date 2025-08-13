@@ -1,0 +1,15 @@
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Datos-Reservas\bin\Debug\net8.0\Capa-Datos-Reservas.deps.json
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Datos-Reservas\bin\Debug\net8.0\Capa-Datos-Reservas.runtimeconfig.json
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Datos-Reservas\bin\Debug\net8.0\Capa-Datos-Reservas.dll
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Datos-Reservas\bin\Debug\net8.0\Capa-Datos-Reservas.pdb
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Datos-Reservas\obj\Debug\net8.0\Capa-Datos-Reservas.csproj.AssemblyReference.cache
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Datos-Reservas\obj\Debug\net8.0\Capa-Datos-Reservas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Datos-Reservas\obj\Debug\net8.0\Capa-Datos-Reservas.AssemblyInfoInputs.cache
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Datos-Reservas\obj\Debug\net8.0\Capa-Datos-Reservas.AssemblyInfo.cs
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Datos-Reservas\obj\Debug\net8.0\Capa-Datos-Reservas.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Datos-Reservas\obj\Debug\net8.0\Capa-Datos-Reservas.sourcelink.json
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Datos-Reservas\obj\Debug\net8.0\Capa-Datos-Reservas.dll
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Datos-Reservas\obj\Debug\net8.0\refint\Capa-Datos-Reservas.dll
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Datos-Reservas\obj\Debug\net8.0\Capa-Datos-Reservas.pdb
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Datos-Reservas\obj\Debug\net8.0\Capa-Datos-Reservas.genruntimeconfig.cache
+C:\Users\LENOVO\OneDrive\Documentos\code\excepsiones.cs\asp.net wed api\capa-presentacion-Reservas\Capa-Datos-Reservas\obj\Debug\net8.0\ref\Capa-Datos-Reservas.dll
