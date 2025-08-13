@@ -176,6 +176,26 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "capa_presentacion_Reservas.Controllers.LeerLoggerController",
+    "Method": "LeerLogger",
+    "RelativePath": "api/LeerLogger/ver-Log",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
     "ContainingType": "capa_presentacion_Reservas.Controllers.RegistroUsuarioController",
     "Method": "LoginUsuario",
     "RelativePath": "api/RegistroUsuario/Login-usuario",

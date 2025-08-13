@@ -73,15 +73,4 @@ add constraint idx_noRepetirEstacion UNIQUE (IdEstacion, Fecha, Hora)
 
 
 
---------------------------------------------------------------
-create table Logs(
-Id int not null primary key identity,
-NombreUsuario varchar(50) not null,
-Fecha date not null,
-Hora time not null,
-Accion varchar(max)
-)
- 
-
-
 ------------------------------------------------------------------

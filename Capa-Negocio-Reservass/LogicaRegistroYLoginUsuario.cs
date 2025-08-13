@@ -106,7 +106,7 @@ namespace Capa_Negocio_Reservass
 
 
 
-               LogicaLogger.Info($"El usuario {nombre} se autentico correctamente");
+               LogicaLogger.Info($"El usuario {nombre} se autentico correctamente a las {TimeOnly.FromDateTime(DateTime.Now)} el dia {DateOnly.FromDateTime(DateTime.Today)}");
                return usuario;
 
             }

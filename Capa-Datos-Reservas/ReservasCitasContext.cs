@@ -19,7 +19,6 @@ public partial class ReservasCitasContext : DbContext
 
     public virtual DbSet<Estacione> Estaciones { get; set; }
 
-    public virtual DbSet<Log> Logs { get; set; }
 
     public virtual DbSet<RegistroUsuario> RegistroUsuarios { get; set; }
 
@@ -60,18 +59,7 @@ public partial class ReservasCitasContext : DbContext
                 .IsUnicode(false);
         });
 
-        modelBuilder.Entity<Log>(entity =>
-        {
-            entity.HasKey(e => e.Id).HasName("PK__Logs__3214EC075F0254D7");
-
-            entity.HasIndex(e => e.NombreUsuario, "idx_usuarioLogs");
-
-            entity.Property(e => e.Accion).IsUnicode(false);
-            entity.Property(e => e.NombreUsuario)
-                .HasMaxLength(50)
-                .IsUnicode(false);
-        });
-
+     
         modelBuilder.Entity<RegistroUsuario>(entity =>
         {
             entity.HasKey(e => e.Id).HasName("PK__Registro__3214EC076AA3A1C2");

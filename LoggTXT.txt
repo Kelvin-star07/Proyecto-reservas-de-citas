@@ -1,2 +1,8 @@
 2025-08-13 13:31:14 ---> Info:El usuario Kelvin Jose se autentico correctamente
 2025-08-13 13:31:45 ---> Info:El usuario Kelvin Jose consulto su cita en fecha: 13/08/2025 01:31:45 p. m.
+2025-08-13 14:13:35 ---> Info:El usuario Kelvin Jose se autentico correctamente
+2025-08-13 14:14:21 ---> Info:El admin 'Kelvin Jose' consulto el log a las 02:14 p. m.
+2025-08-13 14:17:51 ---> Info:El usuario Kelvin Jose se autentico correctamente a las 02:17 p. m.
+2025-08-13 14:18:17 ---> Info:El admin 'Kelvin Jose' consulto el log a las 02:18 p. m.
+2025-08-13 14:21:20 ---> Info:El usuario Kelvin Jose se autentico correctamente a las 02:21 p. m. el dia 13/08/2025
+2025-08-13 14:21:48 ---> Info:El admin 'Kelvin Jose' consulto el log a las 02:21 p. m.
